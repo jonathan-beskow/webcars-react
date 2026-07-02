@@ -23,7 +23,7 @@ export function Login() {
   })
 
   function onsubmit(data: FormData) {
-      console.log(data)
+    console.log(data)
   }
 
   return (
@@ -68,7 +68,7 @@ export function Login() {
 
         </form>
 
-          <Link to="/register">
+        <Link to="/register">
           Não possui uma conta? Cadastrar!
         </Link>
 
